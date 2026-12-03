@@ -1,0 +1,38 @@
+:root {
+  /* paleta extraída dos destaques do Instagram da Dra. Edna */
+  --bg: #eeece5;
+  --card: #ffffff;
+  --paper: #faf8f3;
+  --sand: #e7dfcd;
+  --olive-950: #151a0f;
+  --olive-900: #1e2615;
+  --olive-800: #2a3420;
+  --olive-700: #3a4829;
+  --sage: #9db08a;
+  --gold: #b9953f;
+  --gold-soft: #e2cb8a;
+  --gold-ink: #86671a;
+  --ink: #1a1f14;
+  --muted: #6b7062;
+  --soft: #a3a698;
+  --line: rgba(26, 31, 20, 0.12);
+
+  --font-display: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --fs-hero: clamp(2.7rem, 0.7rem + 4.5vw, 6rem);
+  --fs-h2: clamp(2.2rem, 1rem + 3.4vw, 4.4rem);
+  --fs-lg: clamp(1.3rem, 1rem + 0.9vw, 1.8rem);
+  --fs-md: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+  --fs-sm: 0.92rem;
+  --fs-xs: 0.7rem;
+
+  --pad-x: clamp(1.1rem, 0.4rem + 3vw, 3rem);
+  --pad-y: clamp(5rem, 3rem + 7vw, 9.5rem);
+  --max: 1100px;
+  --radius: 28px;
+  --radius-md: 22px;
+  --radius-sm: 16px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
